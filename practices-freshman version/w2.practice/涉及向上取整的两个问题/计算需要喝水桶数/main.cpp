@@ -3,6 +3,7 @@
 //
 #include<iostream>
 #include<cmath>
+
 int main(){
     int h,r;
     std::cin>>h>>r;
